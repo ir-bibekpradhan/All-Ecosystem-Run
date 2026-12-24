@@ -12,7 +12,7 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@feat/bootstrap-pass-through
         with:
-          app_token: Ihp0KRTZwfWcm0Ii3wX8vJ0F2DUVSWdbPne9Q6ihEXNcFkkBfYYI4sQmqY70FMH3jl4qBJHlpZHugCgoOBINVg
+          app_token: 4bURjTAz0xDpa3YVsCLD1mEyJAYT0nmfPyJu3OFFtp3_vnBhoualAJdJq5QgP8ew8V_KGw3CKRWuDgQwnL357w
           api_url: https://app.dev.invisirisk.com
           collect_dependencies: false
       # ============= InvisiRisk Setup End =============
@@ -30,7 +30,7 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@feat/bootstrap-pass-through
         with:
-          app_token: Ihp0KRTZwfWcm0Ii3wX8vJ0F2DUVSWdbPne9Q6ihEXNcFkkBfYYI4sQmqY70FMH3jl4qBJHlpZHugCgoOBINVg
+          app_token: 4bURjTAz0xDpa3YVsCLD1mEyJAYT0nmfPyJu3OFFtp3_vnBhoualAJdJq5QgP8ew8V_KGw3CKRWuDgQwnL357w
           api_url: https://app.dev.invisirisk.com
           collect_dependencies: false
       # ============= InvisiRisk Setup End =============
@@ -48,7 +48,7 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@feat/bootstrap-pass-through
         with:
-          app_token: Ihp0KRTZwfWcm0Ii3wX8vJ0F2DUVSWdbPne9Q6ihEXNcFkkBfYYI4sQmqY70FMH3jl4qBJHlpZHugCgoOBINVg
+          app_token: 4bURjTAz0xDpa3YVsCLD1mEyJAYT0nmfPyJu3OFFtp3_vnBhoualAJdJq5QgP8ew8V_KGw3CKRWuDgQwnL357w
           api_url: https://app.dev.invisirisk.com
           collect_dependencies: false
       # ============= InvisiRisk Setup End =============
@@ -66,7 +66,7 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@feat/bootstrap-pass-through
         with:
-          app_token: Ihp0KRTZwfWcm0Ii3wX8vJ0F2DUVSWdbPne9Q6ihEXNcFkkBfYYI4sQmqY70FMH3jl4qBJHlpZHugCgoOBINVg
+          app_token: 4bURjTAz0xDpa3YVsCLD1mEyJAYT0nmfPyJu3OFFtp3_vnBhoualAJdJq5QgP8ew8V_KGw3CKRWuDgQwnL357w
           api_url: https://app.dev.invisirisk.com
           collect_dependencies: false
       # ============= InvisiRisk Setup End =============
@@ -84,7 +84,7 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@feat/bootstrap-pass-through
         with:
-          app_token: Ihp0KRTZwfWcm0Ii3wX8vJ0F2DUVSWdbPne9Q6ihEXNcFkkBfYYI4sQmqY70FMH3jl4qBJHlpZHugCgoOBINVg
+          app_token: 4bURjTAz0xDpa3YVsCLD1mEyJAYT0nmfPyJu3OFFtp3_vnBhoualAJdJq5QgP8ew8V_KGw3CKRWuDgQwnL357w
           api_url: https://app.dev.invisirisk.com
           collect_dependencies: false
       # ============= InvisiRisk Setup End =============
@@ -102,7 +102,7 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@feat/bootstrap-pass-through
         with:
-          app_token: Ihp0KRTZwfWcm0Ii3wX8vJ0F2DUVSWdbPne9Q6ihEXNcFkkBfYYI4sQmqY70FMH3jl4qBJHlpZHugCgoOBINVg
+          app_token: 4bURjTAz0xDpa3YVsCLD1mEyJAYT0nmfPyJu3OFFtp3_vnBhoualAJdJq5QgP8ew8V_KGw3CKRWuDgQwnL357w
           api_url: https://app.dev.invisirisk.com
           collect_dependencies: false
       # ============= InvisiRisk Setup End =============
@@ -118,7 +118,7 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@feat/bootstrap-pass-through
         with:
-          app_token: Ihp0KRTZwfWcm0Ii3wX8vJ0F2DUVSWdbPne9Q6ihEXNcFkkBfYYI4sQmqY70FMH3jl4qBJHlpZHugCgoOBINVg
+          app_token: 4bURjTAz0xDpa3YVsCLD1mEyJAYT0nmfPyJu3OFFtp3_vnBhoualAJdJq5QgP8ew8V_KGw3CKRWuDgQwnL357w
           api_url: https://app.dev.invisirisk.com
           collect_dependencies: false
       # ============= InvisiRisk Setup End =============
@@ -152,7 +152,7 @@ jobs:
       - name: Setup PSE
         uses: invisirisk/pse-action@feat/bootstrap-pass-through
         with:
-          app_token: Ihp0KRTZwfWcm0Ii3wX8vJ0F2DUVSWdbPne9Q6ihEXNcFkkBfYYI4sQmqY70FMH3jl4qBJHlpZHugCgoOBINVg
+          app_token: 4bURjTAz0xDpa3YVsCLD1mEyJAYT0nmfPyJu3OFFtp3_vnBhoualAJdJq5QgP8ew8V_KGw3CKRWuDgQwnL357w
           api_url: https://app.dev.invisirisk.com
           collect_dependencies: false
       # ============= InvisiRisk Setup End =============
